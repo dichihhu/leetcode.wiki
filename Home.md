@@ -13,3 +13,4 @@ Welcome to the leetcode wiki!
 ## 686 Repeated String Match
 * std::find is faster than hand-made character comparison
 * Code snippets in comments might be toxic, pay attention
+* The reason why STL did not use KMP algorithm is because that it though improves worst-case scenario but needs extra memory. It might not worth the effort in normal scenarios.
