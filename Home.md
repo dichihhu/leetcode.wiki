@@ -9,3 +9,7 @@ Welcome to the leetcode wiki!
   3. if the next interval is overlapped with the previous one:
      * if the end point is smaller or equal to the previous end point, ignore this interval
      * if the end point is larger than the previous end point, replace the end point
+
+## 686 Repeated String Match
+* std::find is faster than hand-made character comparison
+* Code snippets in comments might be toxic, pay attention
