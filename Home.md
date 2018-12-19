@@ -14,3 +14,9 @@ Welcome to the leetcode wiki!
 * std::find is faster than hand-made character comparison
 * Code snippets in comments might be toxic, pay attention
 * The reason why STL did not use KMP algorithm is because that it though improves worst-case scenario but needs extra memory. It might not worth the effort in normal scenarios.
+
+## 55 Jump Game
+* For using recursion, remember to firstly define end conditions.
+* Test cases help in finding solutions.
+* Dynamic programming: top-down methods can be improved by memoization. Bottom-up methods remove recursion and use less memory.
+* what if the question asks for all possible paths?
