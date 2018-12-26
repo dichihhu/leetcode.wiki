@@ -25,4 +25,4 @@ Welcome to the leetcode wiki!
 * Brute force solution: O(n^2)
 * Sort the indices by associated values; there is a ramp if and only if a later element has a larger index than the previous one:  Time O(nlog(n)), Space O(n)
 * Find the local minimum indices and push them into a stack; for each local min the ramp only exists if there is a larger value exists with a larger index; Test from the last element of the sequence to check if the pair (stack.front(), last) forms a ramp, if not, pop the stack and test next entry in the stack: Time O(n), Space O(n)
-* Making the input sequence "convex" transforms the problem an easier equivalent.
+* Making the input sequence "convex" transforms the problem into an easier equivalent.
